@@ -36,8 +36,8 @@ window.MARA_RECIPES = {
   },
   catPalette: ["#2E7D6B", "#8A4A78", "#7C8C3E", "#6E5690", "#3E7D6E"],
 
-  order: ["bacidimara", "polloallimone", "tortacioccolato", "orecchiettetonno", "gnocchiricottaspinaci", "caponatabastarda", "pastella", "maionese", "risiebisi", "tabuleh", "zucchine", "cotolettepollo", "tzatziki", "pestotrapanese", "pescheripiene", "insalatagreca", "insalatapantesca", "insalatarussa", "capesantegratinate"],
-  recentOrder: ["pastella", "zucchine", "tortacioccolato", "insalatapantesca", "maionese", "insalatarussa", "risiebisi", "cotolettepollo", "orecchiettetonno", "tzatziki", "caponatabastarda", "pestotrapanese", "pescheripiene", "tabuleh", "insalatagreca", "polloallimone", "bacidimara", "capesantegratinate", "gnocchiricottaspinaci"],
+  order: ["bacidimara", "polloallimone", "tortacioccolato", "orecchiettetonno", "gnocchiricottaspinaci", "caponatabastarda", "pastella", "knodelbruna", "maionese", "risiebisi", "tabuleh", "zucchine", "cotolettepollo", "tzatziki", "pestotrapanese", "pescheripiene", "insalatagreca", "insalatapantesca", "insalatarussa", "capesantegratinate"],
+  recentOrder: ["pastella", "zucchine", "tortacioccolato", "insalatapantesca", "maionese", "insalatarussa", "risiebisi", "cotolettepollo", "orecchiettetonno", "tzatziki", "caponatabastarda", "pestotrapanese", "pescheripiene", "tabuleh", "insalatagreca", "polloallimone", "bacidimara", "capesantegratinate", "gnocchiricottaspinaci", "knodelbruna"],
   recipes: {
     pastella: {
       published: true,
@@ -177,6 +177,31 @@ window.MARA_RECIPES = {
       notes: [
         { it: "Io aggiungo anche un cucchiaio di aceto di vino bianco insieme alle erbe: dà una punta di acidità che a me piace molto.", en: "I also add a tablespoon of white wine vinegar along with the herbs: it gives a touch of acidity that I really like.", by: "ale" },
         { it: "Questa salsa greca è per noi indissolubilmente legata all'isola di Skyros, dove nel 1987, quando ero ancora una ragazzina, facemmo una vacanza meravigliosa e l'assaggiammo per la prima volta. A Skyros non siamo più tornate, ma da allora lo tzatziki è spesso sulla nostra tavola.", en: "For us this Greek sauce is inseparable from the island of Skyros, where in 1987, when I was still a girl, we had a wonderful holiday and tasted it for the first time. We never went back to Skyros, but since then tzatziki has often been on our table.", by: "ale" }
+      ]
+    },
+    knodelbruna: {
+      published: true,
+      day: "27", mIt: "febbraio", mEn: "February",
+      date: { it: "27 febbraio 2004", en: "27 February 2004" },
+      cat: { it: "primi piatti", en: "first course" },
+      name: { it: "Kn\u00f6del di Bruna", en: "Bruna's Kn\u00f6del (stuffed bread dumplings)" },
+      meta: { it: "", en: "" },
+      servings: { it: "12 kn\u00f6del, per 4-6 persone", en: "12 kn\u00f6del, serves 4-6" },
+      time: { it: "Preparazione 40 min", en: "Preparation 40 min" },
+      img: "photos/knodelbruna-1.jpg",
+      pageImg: ["photos/knodelbruna-1.jpg", "photos/knodelbruna-2.jpg"],
+      photo: { it: "[ foto: i kn\u00f6del con il sugo d'arrosto e il Parmigiano ]", en: "[ photo: the kn\u00f6del with roast gravy and Parmigiano ]" },
+      ing: {
+        it: ["\u00a7 Per l'involucro di pane", "400 g di pane da tramezzini, privato della crosta", "150 ml di latte", "3 tuorli", "farina, per infarinare", "\u00a7 Per il ripieno", "150 g di arrosto di anatra, faraona o vitello", "100 g di prosciutto crudo", "1 tuorlo", "10 g di Parmigiano Reggiano grattugiato", "\u00a7 Per condire", "sugo d'arrosto", "Parmigiano Reggiano grattugiato"],
+        en: ["\u00a7 For the bread casing", "400 g sandwich bread, crusts removed", "150 ml milk", "3 egg yolks", "flour, for dusting", "\u00a7 For the filling", "150 g roast duck, guinea fowl or veal", "100 g prosciutto crudo", "1 egg yolk", "10 g grated Parmigiano Reggiano", "\u00a7 To dress", "roast gravy", "grated Parmigiano Reggiano"]
+      },
+      steps: {
+        it: ["Taglia il pane a quadrotti e mettilo nel mixer con il latte e i tuorli. Frulla fino a ottenere un impasto sodo e modellabile, anche se un po' appiccicoso: la quantit\u00e0 di latte pu\u00f2 variare leggermente secondo il tipo di pane, quindi regolati sulla consistenza.", "Sempre nel mixer, trita a parte la carne con il prosciutto crudo, il tuorlo e il Parmigiano.", "Con il ripieno forma dodici polpettine da circa 25 g.", "Preleva circa 50 g di impasto di pane con le mani leggermente bagnate, appiattiscilo sul palmo, appoggia al centro una polpettina e richiudi l'impasto intorno, sigillandolo bene. Forma una palla e passala nella farina.", "Porta a bollore abbondante acqua salata e cuoci i kn\u00f6del. Quando vengono a galla, lasciali ancora un paio di minuti, poi scolali con una schiumarola.", "Condiscili con il sugo d'arrosto caldo, due o tre cucchiai a porzione, e completa con il Parmigiano grattugiato."],
+        en: ["Cut the bread into small squares and put it in the food processor with the milk and the egg yolks. Blend to a firm, mouldable dough, even if slightly sticky: the amount of milk can vary a little depending on the bread, so go by the texture.", "In the same processor, separately chop the meat with the prosciutto, the egg yolk and the Parmigiano.", "Shape the filling into twelve little balls of about 25 g each.", "With slightly wet hands, take about 50 g of the bread dough, flatten it on your palm, place a ball of filling in the middle and close the dough around it, sealing it well. Roll it into a ball and dust it with flour.", "Bring a large pan of salted water to the boil and cook the kn\u00f6del. Once they rise to the surface, give them a couple more minutes, then lift them out with a slotted spoon.", "Dress them with the hot roast gravy, two or three spoonfuls per serving, and finish with grated Parmigiano."]
+      },
+      notes: [
+        { it: "Questo \u00e8 un piatto che ho sempre e solo mangiato a casa, cucinato da mia madre. Non l'ho mai trovato altrove, e non ne ho mai trovato la ricetta scritta.\nLei la sera prima metteva a bagno nel latte il pane raffermo tagliato a dadini. Poi cuoceva un arrosto di vitello: a cottura ultimata ne tagliava qualche fetta e la macinava insieme al prosciutto crudo, per farne le polpettine da chiudere dentro il pane. Io, che cerco sempre la via pi\u00f9 veloce, uso un procedimento e qualche ingrediente diversi.", en: "This is a dish I have only ever eaten at home, cooked by my mother. I have never come across it anywhere else, and I have never found the recipe written down.\nThe evening before, she would soak diced stale bread in milk. Then she would roast a joint of veal: once it was done, she would cut a few slices and mince them together with the prosciutto, to make the little balls to be enclosed in the bread. I always look for the quicker way, so I use a different method and one or two different ingredients." },
+        { it: "Bruna era mia nonna. Non era una cuoca particolarmente raffinata, anche perch\u00e9 cucinare per mio nonno non dava nessuna soddisfazione: voleva sempre le stesse tre cose, e non erano certo piatti da buongustaio. Nei pranzi di famiglia per\u00f2 mia nonna dava il suo meglio, e alcune cose le faceva benissimo. Questi kn\u00f6del erano fra quelle: li rifaceva a ogni festa comandata, con grande entusiasmo di tutta la famiglia.", en: "Bruna was my grandmother. She was not a particularly refined cook, partly because cooking for my grandfather brought no satisfaction at all: he always wanted the same three things, and they were hardly a gourmet's dishes. At family lunches, though, my grandmother gave her best, and some things she made beautifully. These kn\u00f6del were among them: she made them again at every feast day, to the great delight of the whole family.", by: "ale" }
       ]
     },
     caponatabastarda: {

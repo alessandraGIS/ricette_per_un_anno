@@ -36,9 +36,33 @@ window.MARA_RECIPES = {
   },
   catPalette: ["#2E7D6B", "#8A4A78", "#7C8C3E", "#6E5690", "#3E7D6E"],
 
-  order: ["bacidimara", "polloallimone", "tortacioccolato", "orecchiettetonno", "gnocchiricottaspinaci", "caponatabastarda", "pastella", "knodelbruna", "maionese", "risiebisi", "tabuleh", "zucchine", "cotolettepollo", "tzatziki", "pestotrapanese", "pescheripiene", "insalatagreca", "insalatapantesca", "insalatarussa", "capesantegratinate"],
-  recentOrder: ["pastella", "zucchine", "tortacioccolato", "insalatapantesca", "maionese", "insalatarussa", "risiebisi", "cotolettepollo", "orecchiettetonno", "tzatziki", "caponatabastarda", "pestotrapanese", "pescheripiene", "tabuleh", "insalatagreca", "polloallimone", "bacidimara", "capesantegratinate", "gnocchiricottaspinaci", "knodelbruna"],
+  order: ["bacidimara", "polloallimone", "tortacioccolato", "orecchiettetonno", "gnocchiricottaspinaci", "caponatabastarda", "zuppacipolle", "pastella", "knodelbruna", "maionese", "risiebisi", "tabuleh", "zucchine", "cotolettepollo", "tzatziki", "pestotrapanese", "pescheripiene", "insalatagreca", "insalatapantesca", "insalatarussa", "capesantegratinate"],
+  recentOrder: ["pastella", "zucchine", "tortacioccolato", "insalatapantesca", "maionese", "insalatarussa", "risiebisi", "cotolettepollo", "orecchiettetonno", "tzatziki", "caponatabastarda", "pestotrapanese", "pescheripiene", "tabuleh", "insalatagreca", "polloallimone", "bacidimara", "capesantegratinate", "gnocchiricottaspinaci", "knodelbruna", "zuppacipolle"],
   recipes: {
+    zuppacipolle: {
+      published: true,
+      day: "24", mIt: "febbraio", mEn: "February",
+      date: { it: "24 febbraio 2004", en: "24 February 2004" },
+      cat: { it: "primi piatti", en: "first course" },
+      name: { it: "Zuppa di cipolle", en: "Onion soup" },
+      meta: { it: "", en: "" },
+      servings: { it: "Per 4 persone", en: "Serves 4" },
+      time: { it: "Preparazione e cottura 1 h", en: "Preparation and cooking 1 h" },
+      img: "photos/zuppacipolle.jpg",
+      photo: { it: "[ foto: la zuppa di cipolle gratinata nel coccio ]", en: "[ photo: the onion soup gratinated in its earthenware bowl ]" },
+      ing: {
+        it: ["800 g di cipolle bionde", "20 g di olio extravergine di oliva", "30 ml di cognac (facoltativo)", "30 g di burro", "10 g di maizena", "100 ml di acqua", "1 l di brodo di cappone, di manzo o di entrambi", "200 g di Emmental", "8 fette di baguette", "sale e pepe"],
+        en: ["800 g yellow onions", "20 g extra-virgin olive oil", "30 ml cognac (optional)", "30 g butter", "10 g cornflour", "100 ml water", "1 l capon or beef stock, or a mixture of the two", "200 g Emmental", "8 slices of baguette", "salt and pepper"]
+      },
+      steps: {
+        it: ["Sbuccia le cipolle e affettale sottilmente. Scalda l'olio in una casseruola, aggiungi le cipolle, il sale e il pepe e cuoci a fuoco lento per 30-40 minuti, mescolando spesso e aggiungendo poco brodo quando serve. Devono diventare molto morbide senza bruciarsi.", "Se lo usi, aggiungi il cognac verso la fine della cottura delle cipolle e lascialo evaporare un paio di minuti senza coperchio.", "In un pentolino sciogli il burro e aggiungi la maizena stemperata nell'acqua fredda. Cuoci per circa 2 minuti mescolando senza fermarti. Unisci il composto alle cipolle e mescola energicamente, in modo da disfarle in parte: deve risultare cremoso, né troppo liquido né troppo asciutto.", "Taglia la baguette a fette di 1,5-2 cm. Disponile su una teglia e tostale in forno statico preriscaldato a 150 °C per circa 15 minuti, girandole a metà cottura. Devono restare ben asciutte e croccanti, appena dorate.", "Grattugia grossolanamente l'Emmental e scalda il brodo.", "Prepara quattro ciotole di coccio o pirofile adatte al grill e riempile in quest'ordine, dividendo ogni cosa in parti uguali: le fettine di baguette sul fondo, poi le cipolle, poi metà dell'Emmental. Versa il brodo caldo fino a coprire il pane e finisci con l'Emmental rimasto.", "Passa le pirofile nella parte medio-alta del forno preriscaldato col grill a 220-230 °C e lascia gratinare 5-8 minuti, controllando spesso, finché il formaggio è fuso e la superficie ben dorata. Servi ben calda."],
+        en: ["Peel the onions and slice them thinly. Heat the oil in a pan, add the onions, salt and pepper and cook over low heat for 30-40 minutes, stirring often and adding a little stock when needed. They should become very soft without browning.", "If you are using it, add the cognac towards the end of the onions' cooking and let it evaporate for a couple of minutes, uncovered.", "Melt the butter in a small pan and add the cornflour slaked in the cold water. Cook for about 2 minutes, stirring constantly. Stir the mixture into the onions, beating well so that they partly break down: it should be creamy, neither too runny nor too dry.", "Cut the baguette into slices 1.5-2 cm thick. Lay them on a baking tray and toast them in a static oven preheated to 150 °C for about 15 minutes, turning them halfway. They should be thoroughly dry and crisp, only just golden.", "Coarsely grate the Emmental and heat the stock.", "Set out four earthenware bowls or dishes suitable for the grill and fill them in this order, dividing everything equally: the baguette slices on the bottom, then the onions, then half the Emmental. Pour over the hot stock until the bread is covered and finish with the remaining Emmental.", "Put the dishes in the upper-middle part of the oven, preheated with the grill at 220-230 °C, and let them gratinate for 5-8 minutes, checking often, until the cheese has melted and the surface is well browned. Serve piping hot."]
+      },
+      notes: [
+        { it: "Con l'Emmental la zuppa resta dolce e filante. Chi la preferisce più saporita può usare il Gruyère, il formaggio della versione francese, che però non si trova ovunque: attenzione che quello venduto come groviera di solito è un formaggio tipo Emmental, non Gruyère.", en: "With Emmental the soup stays sweet and stringy. If you prefer it more savoury, use Gruyère, the cheese of the French version, though it isn't available everywhere: beware that what is sold in Italy as groviera is usually an Emmental-style cheese, not Gruyère." },
+        { it: "Con la baguette precotta del supermercato non mi sono trovata: anche dopo la tostatura, una volta nel brodo il pane resta troppo tenace. Prendila in panetteria, magari del giorno prima.", en: "Part-baked supermarket baguette didn't work for me: even after toasting, once it is in the stock the bread stays too tough. Buy it from a bakery, ideally a day old.", by: "ale" }
+      ]
+    },
     pastella: {
       published: true,
       veg: true,

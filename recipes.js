@@ -36,8 +36,8 @@ window.MARA_RECIPES = {
   },
   catPalette: ["#2E7D6B", "#8A4A78", "#7C8C3E", "#6E5690", "#3E7D6E"],
 
-  order: ["bacidimara", "polloallimone", "tortacioccolato", "orecchiettetonno", "gnocchiricottaspinaci", "caponatabastarda", "zuppacipolle", "pastella", "knodelbruna", "maionese", "risiebisi", "tabuleh", "zucchine", "cotolettepollo", "tzatziki", "pestotrapanese", "pescheripiene", "insalatagreca", "insalatapantesca", "insalatarussa", "capesantegratinate"],
-  recentOrder: ["pastella", "zucchine", "tortacioccolato", "insalatapantesca", "maionese", "insalatarussa", "risiebisi", "cotolettepollo", "orecchiettetonno", "tzatziki", "caponatabastarda", "pestotrapanese", "pescheripiene", "tabuleh", "insalatagreca", "polloallimone", "bacidimara", "capesantegratinate", "gnocchiricottaspinaci", "knodelbruna", "zuppacipolle"],
+  order: ["bacidimara", "polloallimone", "tortacioccolato", "orecchiettetonno", "gnocchiricottaspinaci", "caponatabastarda", "zuppacipolle", "pastella", "knodelbruna", "maionese", "risiebisi", "tortacarote", "tabuleh", "zucchine", "cotolettepollo", "tzatziki", "pestotrapanese", "pescheripiene", "insalatagreca", "insalatapantesca", "insalatarussa", "capesantegratinate"],
+  recentOrder: ["pastella", "zucchine", "tortacioccolato", "insalatapantesca", "maionese", "insalatarussa", "risiebisi", "cotolettepollo", "orecchiettetonno", "tzatziki", "caponatabastarda", "pestotrapanese", "pescheripiene", "tabuleh", "insalatagreca", "polloallimone", "bacidimara", "capesantegratinate", "gnocchiricottaspinaci", "knodelbruna", "zuppacipolle", "tortacarote"],
   recipes: {
     zuppacipolle: {
       published: true,
@@ -251,6 +251,31 @@ window.MARA_RECIPES = {
       notes: [
         { it: "\"Bastarda\" perché è una versione semplificata e un po' blasfema della ricetta tradizionale. Velocissima da fare: si inforna tutto insieme, basta mescolare ogni tanto e, soprattutto, non si frigge.", en: "\"Bastarda\" because it's a simplified and slightly blasphemous version of the traditional recipe. Very quick to make: everything goes into the oven together, you just stir now and then and, above all, nothing is fried." },
         { it: "D'estate uso le melanzane lunghe e tengo la buccia, che è sottile e tenera e aiuta i tocchetti a non sfaldarsi durante l'ora di forno; d'inverno uso quelle tonde, che hanno la buccia più spessa e coriacea, e le sbuccio. Le olive invece io non le metto, perché, a mio gusto personale, si sentono troppo.", en: "In summer I use the long aubergines and keep the skin on: it is thin and tender and helps the pieces hold together through the hour in the oven; in winter I use the round ones, whose skin is thicker and tougher, and I peel them. The olives I leave out, because to my own taste they come through too strongly." }
+      ]
+    },
+    tortacarote: {
+      published: true,
+      veg: true,
+      day: "03", mIt: "maggio", mEn: "May",
+      date: { it: "3 maggio 2004", en: "3 May 2004" },
+      cat: { it: "dolci", en: "desserts" },
+      name: { it: "Torta di carote e mandorle", en: "Carrot and almond cake" },
+      meta: { it: "", en: "" },
+      servings: { it: "Per uno stampo a cerniera da 24 cm", en: "For a 24 cm springform tin" },
+      time: { it: "Preparazione 30 min, cottura circa 30 min", en: "Preparation 30 min, baking about 30 min" },
+      img: "photos/tortacarote-1.jpg",
+      pageImg: ["photos/tortacarote-1.jpg", "photos/tortacarote-2.jpg"],
+      photo: { it: "[ foto: la torta di carote e mandorle spolverata di zucchero a velo ]", en: "[ photo: the carrot and almond cake dusted with icing sugar ]" },
+      ing: {
+        it: ["200 g di carote pelate", "200 g di farina di mandorle", "150 g di zucchero", "80 g di fecola di patate", "4 uova", "scorza grattugiata di un limone o di un'arancia non trattati", "1 pizzico di sale", "zucchero a velo, per decorare"],
+        en: ["200 g peeled carrots", "200 g ground almonds", "150 g sugar", "80 g potato starch", "4 eggs", "grated zest of an unwaxed lemon or orange", "1 pinch of salt", "icing sugar, to decorate"]
+      },
+      steps: {
+        it: ["Pela le carote, pesale e grattugiale con una grattugia a fori piccoli. In alternativa tagliale a rondelle e tritale nel mixer a brevi impulsi, raccogliendo ogni tanto con una spatola quelle rimaste sulle pareti, fino a ottenere un trito fine e uniforme senza ridurle in purea.", "Trasferiscile in un colino sufficientemente capiente e schiacciale con il dorso di un cucchiaio, senza premere troppo: serve togliere il liquido in eccesso, non asciugarle.", "Separa i tuorli dagli albumi e lavora i tuorli con lo zucchero fino a ottenere un composto chiaro e spumoso.", "Mescola la farina di mandorle con la fecola setacciata e il pizzico di sale. Unisci ai tuorli montati le carote, la miscela di ingredienti secchi e la scorza grattugiata, e amalgama bene.", "Monta gli albumi a neve ferma e incorporali delicatamente al composto, mescolando dal basso verso l'alto.", "Versa l'impasto nello stampo imburrato e infarinato. Cuoci in forno statico preriscaldato a 170 \u00b0C, sul ripiano medio-basso, per circa 30 minuti, controllando con uno stecchino dopo i primi 25.", "Lascia raffreddare completamente, sforma la torta e spolverizzala di zucchero a velo."],
+        en: ["Peel the carrots, weigh them and grate them on the small holes of a grater. Alternatively slice them and chop them in a food processor in short pulses, scraping down the sides now and then, until you have a fine, even mince without reducing them to a purée.", "Tip them into a roomy sieve and press them with the back of a spoon, without pressing too hard: the point is to lose the excess liquid, not to dry them out.", "Separate the yolks from the whites and beat the yolks with the sugar until pale and foamy.", "Mix the ground almonds with the sifted potato starch and the pinch of salt. Add the carrots, the dry mixture and the grated zest to the beaten yolks and combine well.", "Whisk the whites to stiff peaks and fold them in gently, lifting the mixture from the bottom upwards.", "Pour the batter into the buttered and floured tin. Bake in a static oven preheated to 170 \u00b0C, on a low-middle shelf, for about 30 minutes, testing with a skewer after the first 25.", "Let it cool completely, turn it out and dust it with icing sugar."]
+      },
+      notes: [
+        { it: "Nella ricetta originale le mandorle si tritavano fini con la buccia. Con la farina di mandorle \u00e8 pi\u00f9 comodo e la torta resta pi\u00f9 chiara; con la buccia viene pi\u00f9 scura e il sapore di mandorla si sente di pi\u00f9. Per tritarle usa il mixer a brevi impulsi, insieme a un paio di cucchiai dello zucchero della ricetta: assorbe l'olio e impedisce che si impastino. Fermati appena sono ridotte in farina, prima che comincino a diventare crema.", en: "In the original recipe the almonds were finely ground with their skins on. Ground almonds are easier and keep the cake paler; with the skins it comes out darker and the almond flavour is stronger. To grind them, use a food processor in short pulses together with a couple of spoonfuls of the sugar from the recipe: it absorbs the oil and stops them clumping. Stop as soon as they are reduced to a flour, before they begin to turn into a paste.", by: "ale" }
       ]
     },
     tabuleh: {

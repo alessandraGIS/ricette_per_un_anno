@@ -36,7 +36,7 @@ window.MARA_RECIPES = {
   },
   catPalette: ["#2E7D6B", "#8A4A78", "#7C8C3E", "#6E5690", "#3E7D6E"],
 
-  order: ["bacidimara", "polloallimone", "tortacioccolato", "orecchiettetonno", "gnocchiricottaspinaci", "caponatabastarda", "zuppacipolle", "pastella", "knodelbruna", "maionese", "risiebisi", "tortacarote", "tabuleh", "zucchine", "cotolettepollo", "tzatziki", "pestotrapanese", "pescheripiene", "insalatagreca", "insalatapantesca", "insalatarussa", "capesantegratinate"],
+  order: ["bacidimara", "polloallimone", "tortacioccolato", "orecchiettetonno", "gnocchiricottaspinaci", "caponatabastarda", "zuppacipolle", "pastella", "knodelbruna", "maionese", "risiebisi", "tortacarote", "tabuleh", "zucchine", "cotolettepollo", "tzatziki", "pestotrapanese", "pescheripiene", "insalatagreca", "insalatapantesca", "insalatarussa", "vellutatazucca", "capesantegratinate"],
   recentOrder: ["pastella", "zucchine", "tortacioccolato", "insalatapantesca", "maionese", "insalatarussa", "risiebisi", "cotolettepollo", "orecchiettetonno", "tzatziki", "caponatabastarda", "pestotrapanese", "pescheripiene", "tabuleh", "insalatagreca", "polloallimone", "bacidimara", "capesantegratinate", "gnocchiricottaspinaci", "knodelbruna", "zuppacipolle", "tortacarote"],
   recipes: {
     zuppacipolle: {
@@ -301,6 +301,31 @@ window.MARA_RECIPES = {
       notes: [
         { it: "Il prezzemolo deve essere molto abbondante! La menta invece, se preferisci, puoi sostituirla con il basilico. E se ti piace, aggiungi anche un po' di zaatar.", en: "The parsley should be really plentiful! The mint, on the other hand, you can swap for basil if you prefer. And if you like it, add a little za'atar too." },
         { it: "Bulgur e cous cous possono richiedere quantità d'acqua, modalità e tempi di preparazione diversi a seconda del prodotto. Se sulla confezione sono riportate indicazioni differenti, segui quelle, utilizzando comunque il succo di 3 limoni e regolando di conseguenza la quantità d'acqua. Meglio rimanere leggermente indietro con i liquidi: il bulgur o il cous cous deve risultare ben sgranato e non troppo umido, considerando che anche i pomodori rilasceranno parte della loro acqua.", en: "Bulgur and couscous can need different amounts of water, methods and timings depending on the product. If the packet says otherwise, follow that, still using the juice of 3 lemons and adjusting the water accordingly. Better to stay slightly short on liquid: the bulgur or couscous should end up well separated and not too wet, bearing in mind that the tomatoes will release some of their water too.", by: "ale" }
+      ]
+    },
+    vellutatazucca: {
+      published: false,
+      veg: true,
+      day: "09", mIt: "novembre", mEn: "November",
+      date: { it: "9 novembre 2004", en: "9 November 2004" },
+      cat: { it: "primi piatti", en: "first course" },
+      name: { it: "Vellutata di zucca", en: "Pumpkin velout\u00e9" },
+      meta: { it: "", en: "" },
+      servings: { it: "Per 4 persone", en: "Serves 4" },
+      time: { it: "Preparazione 15 min, cottura 10 min in pentola a pressione", en: "Preparation 15 min, 10 min in a pressure cooker" },
+      img: "photos/vellutatazucca.jpg",
+      photo: { it: "[ foto: la vellutata di zucca con broccoli e gamberi ]", en: "[ photo: the pumpkin velout\u00e9 with broccoli and prawns ]" },
+      ing: {
+        it: ["800 g di polpa di zucca, preferibilmente Delica o Butternut", "1 cipolla", "400 ml di brodo vegetale", "30 g di olio extravergine di oliva", "100 ml di latte", "sale"],
+        en: ["800 g pumpkin flesh, preferably Delica or Butternut", "1 onion", "400 ml vegetable stock", "30 g extra-virgin olive oil", "100 ml milk", "salt"]
+      },
+      steps: {
+        it: ["Affetta sottilmente la cipolla e falla appassire nella pentola a pressione con l'olio, a fuoco dolce, senza lasciarla colorire.", "Aggiungi la zucca tagliata a cubetti e lasciala insaporire un paio di minuti, mescolando.", "Versa il brodo vegetale, chiudi la pentola e cuoci per 10 minuti dall'inizio del fischio.", "Lascia sfiatare completamente la pentola prima di aprirla.", "Frulla con il frullatore a immersione fino a ottenere una crema liscia e omogenea. Aggiungi il latte, mescola e regola di sale. Se serve, allunga con altro brodo fino alla consistenza che preferisci."],
+        en: ["Slice the onion thinly and soften it in the pressure cooker with the oil, over gentle heat, without letting it colour.", "Add the pumpkin cut into cubes and let it take on flavour for a couple of minutes, stirring.", "Pour in the vegetable stock, close the cooker and cook for 10 minutes from when it starts to whistle.", "Let the cooker release all its steam before opening it.", "Blend with a stick blender to a smooth, even cream. Add the milk, stir and season with salt. If needed, loosen it with a little more stock until it is as thick as you like."]
+      },
+      notes: [
+        { it: "Con questa vellutata ci si pu\u00f2 sbizzarrire con le guarnizioni. Ti do solo qualche idea.\nDue o tre cimette di broccoli cotte al vapore e ripassate in olio aromatizzato con aglio, accompagnate da una quenelle ottenuta mescolando gorgonzola e formaggio spalmabile.\nUna cucchiaiata di cime di rapa cotte al vapore e ripassate in olio con aglio e peperoncino, accompagnate, a piacere, da qualche gambero sgusciato, saltato in olio e insaporito con pepe.\nPi\u00f9 semplicemente, prezzemolo o erba cipollina, mandorle a lamelle tostate oppure semi di zucca. Mezza cucchiaiata di panna fresca montata, non zuccherata, completa magnificamente il tutto.\nTermina sempre con qualche goccia di olio extravergine di oliva a crudo.", en: "You can have fun with the garnishes on this soup. Here are just a few ideas.\nTwo or three broccoli florets, steamed and tossed in garlic-scented oil, with a quenelle made by mixing gorgonzola and cream cheese.\nA spoonful of turnip tops, steamed and tossed in oil with garlic and chilli, with a few peeled prawns if you like, fried in oil and seasoned with pepper.\nMore simply, parsley or chives, toasted flaked almonds or pumpkin seeds. Half a spoonful of unsweetened whipped cream finishes it beautifully.\nAlways end with a few drops of extra-virgin olive oil." },
+        { it: "Puoi prepararla anche in una pentola normale: serve un po' pi\u00f9 di brodo e una cottura pi\u00f9 lunga, circa 30 minuti a fuoco dolce con il coperchio.", en: "You can also make it in an ordinary pan: it needs a little more stock and longer cooking, about 30 minutes over gentle heat with the lid on.", by: "ale" }
       ]
     },
     capesantegratinate: {

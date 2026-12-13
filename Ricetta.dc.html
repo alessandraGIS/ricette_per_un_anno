@@ -232,6 +232,20 @@ document.addEventListener("DOMContentLoaded", function () {
           <div style="font-size:17px; line-height:1.62; color:#4A3A2E;">{{ step.text }}</div>
         </sc-for>
       </div>
+      <!-- Blocco facoltativo sotto il procedimento, per cose che fanno parte della
+           ricetta ma non sono ne' ingredienti ne' passi: per ora i suggerimenti per
+           le guarnizioni della vellutata di zucca. Viene da `extra` in recipes.js. -->
+      <sc-if value="{{ hasExtra }}" hint-placeholder-val="{{ false }}">
+        <div style="margin-top:24px; padding-top:18px; border-top:1px dotted rgba(58,44,34,.28); display:flex; flex-direction:column; gap:12px;">
+          <div style="font-size:16px; line-height:1.55; color:#6B5A4A;">{{ extraIntro }}</div>
+          <sc-for list="{{ extraVoci }}" as="voce" hint-placeholder-count="0">
+            <div style="font-size:17px; line-height:1.62; color:#4A3A2E; padding-left:14px; border-left:2px solid rgba(190,90,52,.4);">{{ voce.text }}</div>
+          </sc-for>
+          <sc-if value="{{ hasExtraChiusura }}" hint-placeholder-val="{{ false }}">
+            <div style="font-size:16px; line-height:1.55; color:#6B5A4A;">{{ extraChiusura }}</div>
+          </sc-if>
+        </div>
+      </sc-if>
     </div>
     <sc-if value="{{ hasCenteredNotes }}" hint-placeholder-val="{{ false }}">
       <div class="notes-desktop" style="grid-column:1 / span 2; grid-row:2;">
@@ -335,7 +349,7 @@ class Component extends DCLogic {
 
     const DB = window.MARA_RECIPES;
     if (!DB || !this.state.id || !DB.recipes[this.state.id]) {
-      return { ...base, r: {}, ingredients: [], steps: [], notes: [], leftNotes: [], rightNotes: [], hasCenteredNotes: false, centeredNotes: [], hasStackedImg: false, hasFanImg: false, fanPhotos: [], hasFramedImg: false, hasPlainImg: false, pinStyle: {}, provenance: "" };
+      return { ...base, r: {}, ingredients: [], steps: [], hasExtra: false, extraIntro: "", extraVoci: [], extraChiusura: "", hasExtraChiusura: false, notes: [], leftNotes: [], rightNotes: [], hasCenteredNotes: false, centeredNotes: [], hasStackedImg: false, hasFanImg: false, fanPhotos: [], hasFramedImg: false, hasPlainImg: false, pinStyle: {}, provenance: "" };
     }
 
     const id = this.state.id;
@@ -429,12 +443,20 @@ class Component extends DCLogic {
     });
     const steps = src.steps[lang].map(s => ({ text: s }));
 
+    // `extra`: blocco facoltativo sotto il procedimento (vedi il markup piu' sopra)
+    const extraSrc = (src.extra && src.extra[lang]) || null;
+    const extraVoci = (extraSrc && extraSrc.voci || []).map(t => ({ text: t }));
+    const hasExtra = extraVoci.length > 0;
+    const extraIntro = (extraSrc && extraSrc.intro) || "";
+    const extraChiusura = (extraSrc && extraSrc.chiusura) || "";
+    const hasExtraChiusura = !!extraChiusura;
+
     const provenance = lang === "it"
       ? "Ricetta tratta dalla mail di mamma del " + src.date.it + ". Ho uniformato il formato; il testo della ricetta resta il suo."
       : "From Mum's email of " + src.date.en + ". I've made the format consistent; the recipe text stays hers.";
 
     return {
-      ...base, r, ingredients, steps, notes, leftNotes, rightNotes, hasCenteredNotes, centeredNotes, hasStackedImg, hasFanImg, fanPhotos, hasFramedImg, hasPlainImg, pinStyle, provenance
+      ...base, r, ingredients, steps, hasExtra, extraIntro, extraVoci, extraChiusura, hasExtraChiusura, notes, leftNotes, rightNotes, hasCenteredNotes, centeredNotes, hasStackedImg, hasFanImg, fanPhotos, hasFramedImg, hasPlainImg, pinStyle, provenance
     };
   }
 }

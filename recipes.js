@@ -37,7 +37,7 @@ window.MARA_RECIPES = {
   catPalette: ["#2E7D6B", "#8A4A78", "#7C8C3E", "#6E5690", "#3E7D6E"],
 
   order: ["bacidimara", "polloallimone", "tortacioccolato", "orecchiettetonno", "gnocchiricottaspinaci", "caponatabastarda", "zuppacipolle", "pastella", "knodelbruna", "maionese", "risiebisi", "tortacarote", "tabuleh", "zucchine", "cotolettepollo", "tzatziki", "pestotrapanese", "pescheripiene", "insalatagreca", "insalatapantesca", "insalatarussa", "vellutatazucca", "capesantegratinate"],
-  recentOrder: ["pastella", "zucchine", "tortacioccolato", "insalatapantesca", "maionese", "insalatarussa", "risiebisi", "cotolettepollo", "orecchiettetonno", "tzatziki", "caponatabastarda", "pestotrapanese", "pescheripiene", "tabuleh", "insalatagreca", "polloallimone", "bacidimara", "capesantegratinate", "gnocchiricottaspinaci", "knodelbruna", "zuppacipolle", "tortacarote"],
+  recentOrder: ["pastella", "zucchine", "tortacioccolato", "insalatapantesca", "maionese", "insalatarussa", "risiebisi", "cotolettepollo", "orecchiettetonno", "tzatziki", "caponatabastarda", "pestotrapanese", "pescheripiene", "tabuleh", "insalatagreca", "polloallimone", "bacidimara", "capesantegratinate", "gnocchiricottaspinaci", "knodelbruna", "zuppacipolle", "tortacarote", "vellutatazucca"],
   recipes: {
     zuppacipolle: {
       published: true,
@@ -304,7 +304,7 @@ window.MARA_RECIPES = {
       ]
     },
     vellutatazucca: {
-      published: false,
+      published: true,
       veg: true,
       day: "09", mIt: "novembre", mEn: "November",
       date: { it: "9 novembre 2004", en: "9 November 2004" },
@@ -316,15 +316,35 @@ window.MARA_RECIPES = {
       img: "photos/vellutatazucca.jpg",
       photo: { it: "[ foto: la vellutata di zucca con broccoli e gamberi ]", en: "[ photo: the pumpkin velout\u00e9 with broccoli and prawns ]" },
       ing: {
-        it: ["800 g di polpa di zucca, preferibilmente Delica o Butternut", "1 cipolla", "400 ml di brodo vegetale", "30 g di olio extravergine di oliva", "100 ml di latte", "sale"],
-        en: ["800 g pumpkin flesh, preferably Delica or Butternut", "1 onion", "400 ml vegetable stock", "30 g extra-virgin olive oil", "100 ml milk", "salt"]
+        it: ["800 g di polpa di zucca, preferibilmente Delica o Butternut", "1 cipolla", "500 ml di brodo vegetale", "30 g di olio extravergine di oliva", "100 ml di latte", "sale", "guarnizioni a piacere"],
+        en: ["800 g pumpkin flesh, preferably Delica or Butternut", "1 onion", "500 ml vegetable stock", "30 g extra-virgin olive oil", "100 ml milk", "salt", "garnishes to taste"]
       },
       steps: {
-        it: ["Affetta sottilmente la cipolla e falla appassire nella pentola a pressione con l'olio, a fuoco dolce, senza lasciarla colorire.", "Aggiungi la zucca tagliata a cubetti e lasciala insaporire un paio di minuti, mescolando.", "Versa il brodo vegetale, chiudi la pentola e cuoci per 10 minuti dall'inizio del fischio.", "Lascia sfiatare completamente la pentola prima di aprirla.", "Frulla con il frullatore a immersione fino a ottenere una crema liscia e omogenea. Aggiungi il latte, mescola e regola di sale. Se serve, allunga con altro brodo fino alla consistenza che preferisci."],
-        en: ["Slice the onion thinly and soften it in the pressure cooker with the oil, over gentle heat, without letting it colour.", "Add the pumpkin cut into cubes and let it take on flavour for a couple of minutes, stirring.", "Pour in the vegetable stock, close the cooker and cook for 10 minutes from when it starts to whistle.", "Let the cooker release all its steam before opening it.", "Blend with a stick blender to a smooth, even cream. Add the milk, stir and season with salt. If needed, loosen it with a little more stock until it is as thick as you like."]
+        it: ["Affetta sottilmente la cipolla e falla appassire nella pentola a pressione con l'olio, a fuoco dolce, senza lasciarla colorire.", "Aggiungi la zucca tagliata a cubetti e lasciala insaporire un paio di minuti, mescolando.", "Versa 350 ml di brodo vegetale e tieni da parte il resto: ogni zucca contiene una quantit\u00e0 d'acqua diversa, quindi \u00e8 pi\u00f9 facile correggere la consistenza dopo la cottura che indovinarla prima. Chiudi la pentola e cuoci per 10 minuti dall'inizio del fischio.", "Lascia sfiatare completamente la pentola prima di aprirla.", "Frulla con il frullatore a immersione fino a ottenere una crema liscia e omogenea. Aggiungi il latte, mescola e regola di sale. Allunga con il brodo tenuto da parte fino alla consistenza che preferisci."],
+        en: ["Slice the onion thinly and soften it in the pressure cooker with the oil, over gentle heat, without letting it colour.", "Add the pumpkin cut into cubes and let it take on flavour for a couple of minutes, stirring.", "Pour in 350 ml of the stock and keep the rest aside: every pumpkin holds a different amount of water, so it is easier to adjust the consistency after cooking than to guess it beforehand. Close the cooker and cook for 10 minutes from when it starts to whistle.", "Let the cooker release all its steam before opening it.", "Blend with a stick blender to a smooth, even cream. Add the milk, stir and season with salt. Loosen it with the stock you kept aside, until it is as thick as you like."]
+      },
+      extra: {
+        it: {
+          intro: "Ecco qualche suggerimento per guarnizioni, vegetariane e non, da comporre su ogni piatto.",
+          voci: [
+            "Due o tre cimette di broccoli cotte al vapore e ripassate in olio aromatizzato con aglio, accompagnate da una quenelle ottenuta mescolando gorgonzola e formaggio spalmabile.",
+            "Una cucchiaiata di cime di rapa cotte al vapore e ripassate in olio con aglio e peperoncino, accompagnate da qualche gambero sgusciato, saltato in olio e insaporito con pepe.",
+            "Pi\u00f9 semplicemente, prezzemolo o erba cipollina, mandorle a lamelle tostate oppure semi di zucca. Mezza cucchiaiata di panna fresca montata, non zuccherata, completa magnificamente il tutto."
+          ],
+          chiusura: "Completa il piatto, in ogni caso, con qualche goccia di olio extravergine di oliva a crudo."
+        },
+        en: {
+          intro: "A few ideas for garnishes, with and without fish, to put together on each plate.",
+          voci: [
+            "Two or three broccoli florets, steamed and tossed in garlic-scented oil, with a quenelle made by mixing gorgonzola and cream cheese.",
+            "A spoonful of turnip tops, steamed and tossed in oil with garlic and chilli, with a few peeled prawns fried in oil and seasoned with pepper.",
+            "More simply, parsley or chives, toasted flaked almonds or pumpkin seeds. Half a spoonful of unsweetened whipped cream finishes it beautifully."
+          ],
+          chiusura: "Whichever you choose, finish the plate with a few drops of extra-virgin olive oil."
+        }
       },
       notes: [
-        { it: "Con questa vellutata ci si pu\u00f2 sbizzarrire con le guarnizioni. Ti do solo qualche idea.\nDue o tre cimette di broccoli cotte al vapore e ripassate in olio aromatizzato con aglio, accompagnate da una quenelle ottenuta mescolando gorgonzola e formaggio spalmabile.\nUna cucchiaiata di cime di rapa cotte al vapore e ripassate in olio con aglio e peperoncino, accompagnate, a piacere, da qualche gambero sgusciato, saltato in olio e insaporito con pepe.\nPi\u00f9 semplicemente, prezzemolo o erba cipollina, mandorle a lamelle tostate oppure semi di zucca. Mezza cucchiaiata di panna fresca montata, non zuccherata, completa magnificamente il tutto.\nTermina sempre con qualche goccia di olio extravergine di oliva a crudo.", en: "You can have fun with the garnishes on this soup. Here are just a few ideas.\nTwo or three broccoli florets, steamed and tossed in garlic-scented oil, with a quenelle made by mixing gorgonzola and cream cheese.\nA spoonful of turnip tops, steamed and tossed in oil with garlic and chilli, with a few peeled prawns if you like, fried in oil and seasoned with pepper.\nMore simply, parsley or chives, toasted flaked almonds or pumpkin seeds. Half a spoonful of unsweetened whipped cream finishes it beautifully.\nAlways end with a few drops of extra-virgin olive oil." },
+        { it: "Con le guarnizioni ci si pu\u00f2 sbizzarrire: oltre a quelle suggerite, inventane altre adattandole al resto del men\u00f9.", en: "You can have fun with the garnishes: beyond the ones suggested here, invent your own, matching them to the rest of the menu." },
         { it: "Puoi prepararla anche in una pentola normale: serve un po' pi\u00f9 di brodo e una cottura pi\u00f9 lunga, circa 30 minuti a fuoco dolce con il coperchio.", en: "You can also make it in an ordinary pan: it needs a little more stock and longer cooking, about 30 minutes over gentle heat with the lid on.", by: "ale" }
       ]
     },

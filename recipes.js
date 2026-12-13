@@ -312,7 +312,7 @@ window.MARA_RECIPES = {
       name: { it: "Vellutata di zucca", en: "Pumpkin velout\u00e9" },
       meta: { it: "", en: "" },
       servings: { it: "Per 4 persone", en: "Serves 4" },
-      time: { it: "Preparazione 15 min, cottura 10 min in pentola a pressione", en: "Preparation 15 min, 10 min in a pressure cooker" },
+      time: { it: "Preparazione 15 min, cottura 15-20 min in pentola a pressione", en: "Preparation 15 min, 15-20 min in a pressure cooker" },
       img: "photos/vellutatazucca.jpg",
       photo: { it: "[ foto: la vellutata di zucca con broccoli e gamberi ]", en: "[ photo: the pumpkin velout\u00e9 with broccoli and prawns ]" },
       ing: {

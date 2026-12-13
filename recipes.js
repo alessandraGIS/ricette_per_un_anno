@@ -325,6 +325,7 @@ window.MARA_RECIPES = {
       },
       extra: {
         it: {
+          titolo: "Le guarnizioni",
           intro: "Ecco qualche suggerimento per guarnizioni, vegetariane e non, da comporre su ogni piatto.",
           voci: [
             "Due o tre cimette di broccoli cotte al vapore e ripassate in olio aromatizzato con aglio, accompagnate da una quenelle ottenuta mescolando gorgonzola e formaggio spalmabile.",
@@ -334,6 +335,7 @@ window.MARA_RECIPES = {
           chiusura: "Completa il piatto, in ogni caso, con qualche goccia di olio extravergine di oliva a crudo."
         },
         en: {
+          titolo: "The garnishes",
           intro: "A few ideas for garnishes, with and without fish, to put together on each plate.",
           voci: [
             "Two or three broccoli florets, steamed and tossed in garlic-scented oil, with a quenelle made by mixing gorgonzola and cream cheese.",

@@ -47,7 +47,7 @@ window.MARA_RECIPES = {
       name: { it: "Zuppa di cipolle", en: "Onion soup" },
       meta: { it: "", en: "" },
       servings: { it: "Per 4 persone", en: "Serves 4" },
-      time: { it: "Preparazione e cottura 1 h", en: "Preparation and cooking 1 h" },
+      time: { it: "Cottura complessiva circa 1 h", en: "Cooking, in all, about 1 h" },
       img: "photos/zuppacipolle.jpg",
       photo: { it: "[ foto: la zuppa di cipolle gratinata nel coccio ]", en: "[ photo: the onion soup gratinated in its earthenware bowl ]" },
       ing: {
@@ -94,7 +94,7 @@ window.MARA_RECIPES = {
       name: { it: "Crema fredda di zucchine", en: "Chilled courgette cream" },
       meta: { it: "", en: "" },
       servings: { it: "Per 4 persone", en: "Serves 4" },
-      time: { it: "Riposo 1h", en: "Rest 1h" },
+      time: { it: "Riposo 1 h", en: "Rest 1 h" },
       img: "photos/zucchine.jpg",
       photo: { it: "[ foto: la crema fredda di zucchine con robiola e granella di pistacchio ]", en: "[ photo: the chilled courgette cream with robiola and pistachio crumble ]" },
       ing: {
@@ -142,7 +142,7 @@ window.MARA_RECIPES = {
       name: { it: "Gnocchi di ricotta e spinaci", en: "Ricotta and spinach gnocchi" },
       meta: { it: "", en: "" },
       servings: { it: "Per 4 persone", en: "Serves 4" },
-      time: { it: "Preparazione 40 min, scolatura degli spinaci 1 ora, riposo 30 min", en: "Preparation 40 min, draining the spinach 1 hour, resting 30 min" },
+      time: { it: "Scolatura degli spinaci 1 ora, riposo 30 min", en: "Draining the spinach 1 hour, resting 30 min" },
       img: "photos/gnocchiricottaspinaci.jpg",
       photo: { it: "[ foto: gli gnocchi di ricotta e spinaci con burro e salvia ]", en: "[ photo: the ricotta and spinach gnocchi with butter and sage ]" },
       ing: {
@@ -211,7 +211,7 @@ window.MARA_RECIPES = {
       name: { it: "Kn\u00f6del di Bruna", en: "Bruna's Kn\u00f6del (stuffed bread dumplings)" },
       meta: { it: "", en: "" },
       servings: { it: "12 kn\u00f6del, per 4-6 persone", en: "12 kn\u00f6del, serves 4-6" },
-      time: { it: "Preparazione 40 min", en: "Preparation 40 min" },
+      time: { it: "", en: "" },
       img: "photos/knodelbruna-1.jpg",
       pageImg: ["photos/knodelbruna-1.jpg", "photos/knodelbruna-2.jpg"],
       photo: { it: "[ foto: i kn\u00f6del con il sugo d'arrosto e il Parmigiano ]", en: "[ photo: the kn\u00f6del with roast gravy and Parmigiano ]" },
@@ -262,7 +262,7 @@ window.MARA_RECIPES = {
       name: { it: "Torta di carote e mandorle", en: "Carrot and almond cake" },
       meta: { it: "", en: "" },
       servings: { it: "Per uno stampo a cerniera da 24 cm", en: "For a 24 cm springform tin" },
-      time: { it: "Preparazione 30 min, cottura circa 30 min", en: "Preparation 30 min, baking about 30 min" },
+      time: { it: "Cottura circa 30 min", en: "Baking about 30 min" },
       img: "photos/tortacarote-1.jpg",
       pageImg: ["photos/tortacarote-1.jpg", "photos/tortacarote-2.jpg"],
       photo: { it: "[ foto: la torta di carote e mandorle spolverata di zucchero a velo ]", en: "[ photo: the carrot and almond cake dusted with icing sugar ]" },
@@ -358,7 +358,7 @@ window.MARA_RECIPES = {
       name: { it: "Capesante gratinate", en: "Gratinated scallops" },
       meta: { it: "", en: "" },
       servings: { it: "Per 4 persone, come antipasto", en: "Serves 4, as a starter" },
-      time: { it: "Preparazione e cottura 20 min", en: "Preparation and cooking 20 min" },
+      time: { it: "Cottura 20 min", en: "Cooking 20 min" },
       img: "photos/capesantegratinate.jpg",
       photo: { it: "[ foto: le capesante gratinate nei loro gusci, sul piatto da portata ]", en: "[ photo: the gratinated scallops in their shells, on the serving dish ]" },
       ing: {

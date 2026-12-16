@@ -57,10 +57,12 @@ function pagina(id, r) {
   const desc = (r.anteprima || "").trim();
 
   // Sia img sia pageImg possono essere una sola foto o un elenco: per l'anteprima
-  // serve una foto sola, e prendo la prima di quelle che la pagina della ricetta
-  // mostra davvero (pageImg, quando c'e').
+  // serve una foto sola, e si prende `img`, cioe' quella scelta per la home. E' la
+  // foto pensata per farsi riconoscere in piccolo, e l'anteprima e' esattamente
+  // quel caso. La prima di pageImg puo' essere un'altra, scelta per come comincia
+  // il racconto nella pagina: nella torta di mele, per esempio, e' la fetta.
   const prima = (v) => (Array.isArray(v) ? v[0] : v) || null;
-  const foto = prima(r.pageImg) || prima(r.img);
+  const foto = prima(r.img) || prima(r.pageImg);
   const ricetta = "../Ricetta.dc.html?r=" + id;
 
   const righe = [

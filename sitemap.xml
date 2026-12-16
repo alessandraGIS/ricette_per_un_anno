@@ -10,6 +10,7 @@
   <!-- le singole ricette (generate automaticamente da recipes.js) -->
   <url><loc>https://www.lericettedimara.it/Ricetta.dc.html?r=bacidimara</loc><priority>0.8</priority></url>
   <url><loc>https://www.lericettedimara.it/Ricetta.dc.html?r=polloallimone</loc><priority>0.8</priority></url>
+  <url><loc>https://www.lericettedimara.it/Ricetta.dc.html?r=tortamele</loc><priority>0.8</priority></url>
   <url><loc>https://www.lericettedimara.it/Ricetta.dc.html?r=tortacioccolato</loc><priority>0.8</priority></url>
   <url><loc>https://www.lericettedimara.it/Ricetta.dc.html?r=orecchiettetonno</loc><priority>0.8</priority></url>
   <url><loc>https://www.lericettedimara.it/Ricetta.dc.html?r=gnocchiricottaspinaci</loc><priority>0.8</priority></url>

@@ -5,7 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Le ricette — Le ricette di Mara</title>
 <meta name="description" content="Tutte le ricette di Mara con ingredienti, dosi e preparazione passo passo: piatti della cucina di casa italiana, spiegati in modo semplice.">
-<link rel="canonical" href="https://www.lericettedimara.it/Ricetta.dc.html">
+<!-- Qui non c'e' un <link rel="canonical">, ed e' voluto. Questo file serve
+     tutte le ricette, una per ogni ?r= diverso: un indirizzo scritto fisso
+     direbbe a Google che sono tutte la stessa pagina, e ne indicizzerebbe una
+     sola. Lo scrive il JavaScript qui sotto, con l'indirizzo della ricetta
+     aperta. Se il JavaScript non gira, non c'e' nessun canonical e Google usa
+     l'indirizzo con cui e' arrivato, che e' quello giusto. -->
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Le ricette di Mara">
 <meta property="og:locale" content="it_IT">
@@ -39,7 +44,14 @@ document.addEventListener("DOMContentLoaded", function () {
       if (el) el.setAttribute(attr, val);
     };
     set('meta[name="description"]', "content", desc);
-    set('link[rel="canonical"]', "href", url);
+    // Il canonical non esiste nel file: va creato, non solo aggiornato.
+    var can = document.querySelector('link[rel="canonical"]');
+    if (!can) {
+      can = document.createElement("link");
+      can.setAttribute("rel", "canonical");
+      document.head.appendChild(can);
+    }
+    can.setAttribute("href", url);
     set('meta[property="og:title"]', "content", titolo);
     set('meta[property="og:description"]', "content", desc);
     set('meta[property="og:url"]', "content", url);
